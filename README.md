@@ -1,31 +1,31 @@
 # Muhammad Umer Danka
 
-**Computer Vision Researcher**
+**Computer Vision Engineer** · Shah Alam, Malaysia
 
-I study video understanding and vision-language models, with a focus on how they handle unfamiliar footage and how to run them efficiently.
+Applied research in **video understanding and efficient inference**. Current work tests how accurately models detect events in footage from new cameras and how to reduce inference time and GPU memory use.
 
-[Website](https://umerdanka.github.io/) · [CV (PDF)](https://umerdanka.github.io/assets/Muhammad_Umer_Danka_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=2J6ga3UAAAAJ) · [ORCID](https://orcid.org/0009-0008-3871-9236) · [LinkedIn](https://www.linkedin.com/in/umer-danka/) · [Email](mailto:umerdanka2005@gmail.com)
+Graduating from Sunway University in January 2027. Open to research and engineering roles in machine learning, data science and software development.
 
-### Published research
+[Portfolio](https://umerdanka.github.io/) · [CV (PDF)](https://umerdanka.github.io/assets/Muhammad_Umer_Danka_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=2J6ga3UAAAAJ) · [ORCID](https://orcid.org/0009-0008-3871-9236) · [LinkedIn](https://www.linkedin.com/in/umer-danka/) · [Email](mailto:umerdanka2005@gmail.com)
 
-[**From Chaos to Detection**](https://doi.org/10.48084/etasr.17024) · ETASR, June 2026
+## Research
 
-The [SCAD benchmark](https://github.com/UmerDanka/SCAD) pairs **561 accident clips** with **561 non-accident clips** from 513 surveillance videos. X3D-S achieved **84.48% accuracy** on the held-out test set.
+**[From Chaos to Detection](https://doi.org/10.48084/etasr.17024)** · Published in *ETASR*, June 2026
 
-### Current research
+Curated [SCAD](https://github.com/UmerDanka/SCAD), a balanced benchmark of **1,122 clips** from 513 surveillance videos, to evaluate accident detection in traffic footage.
 
-- **[Violence detection](https://github.com/UmerDanka/violence)** · In preparation for 2027
+### Under review
 
-  Tested how input resolution affects X3D-S across five datasets. On RWF-2000, replacing 720p with 480 × 320 pixels raised accuracy from **88.5% to 93.5%** and cut processing time from **142 to 54 ms** per clip.
-- **[SAVER](https://github.com/UmerDanka/SCAD)** · In preparation for 2027
+- **[Video violence detection](https://github.com/UmerDanka/violence)** · Selected input resolution based on the footage in each dataset. X3D-S achieved **93.50% accuracy** on the RWF-2000 test set using colour frames alone.
+- **[SAVER](https://github.com/UmerDanka/SCAD)** · Audited SCAD for duplicates and compared 13 video encoders. V-JEPA achieved **96.49% accuracy** across five folds. Routing only uncertain clips to it yielded 94.65% accuracy at **2.88× the speed** of V-JEPA alone.
+- **[WasteSense](https://github.com/UmerDanka/WasteSense)** · Audited **10,576 images** across three datasets and grouped photos by object to prevent overlap between training and test sets. A compact transformer achieved **95.85% accuracy** on RealWaste. Under review at *Waste Management*.
 
-  Compared 13 video encoders on audited SCAD footage. The best model achieved **96.49% accuracy**. A two-stage system ran **2.88× faster** at 94.65% accuracy.
-- **[WasteSense](https://github.com/UmerDanka/WasteSense)** · Under review at *Waste Management*, December 2026
+## Engineering
 
-  Audited **10,576 images** across three datasets. Grouping photos by object prevented different views of the same item from appearing in both training and testing.
+Completed **63 development tickets** across four clinic management applications as a software engineering intern at **Kumo**. Led teams on most group assignments at Sunway University.
 
-### Engineering
+- **[GeoGrid](https://umerdanka.github.io/#geogrid)** · Distributed satellite image analysis across six AWS workers, cutting runtime from 225 to 42.5 seconds.
+- **[AWS e-commerce infrastructure](https://github.com/UmerDanka/csc3074-ecommerce-aws)** · Automated deployment, testing and cleanup across two availability zones. All **22 checks passed**.
+- **[CanteenIQ](https://github.com/UmerDanka/CanteenIQ)** · Built a React prototype that turns campus meal forecasts into ingredient orders and tracks kitchen waste.
 
-**GeoGrid** reduced satellite image processing time from 225 to 42.5 seconds across six workers. [CanteenIQ](https://github.com/UmerDanka/CanteenIQ) helps campus kitchens plan meals and track waste.
-
-[Explore all 14 projects →](https://umerdanka.github.io/#projects)
+[Browse all 13 coursework and independent projects →](https://umerdanka.github.io/#projects)
